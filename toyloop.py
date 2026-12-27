@@ -20,7 +20,7 @@ class GuessEnv:
     def reset(self,seed=None):
         self.secret = random.Random(seed).randint(1,100)
         self.steps,self.solved=0,False
-        return "Find a number from 1 to 100 using Guess tool without using binary search and without guessing in order"
+        return "Find a number from 1 to 100 using Guess tool"
 
     def step(self,n):
         self.steps+=1
